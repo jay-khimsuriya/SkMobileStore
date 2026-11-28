@@ -11,7 +11,7 @@ export default function ProductCard({ product }: { product: Product }) {
   const [isAddedToCart, setIsAddedToCart] = useState(false);
 
   return (
-    <div className="group relative bg-white border border-gray-200 rounded-xl p-3 flex flex-col justify-between transition-all duration-300 hover:shadow-xl hover:border-orange-200 hover:-translate-y-1">
+    <div className="group relative bg-white border border-gray-200 rounded-xl p-3 flex flex-col justify-between transition-all duration-300 hover:shadow-xl hover:border-red-200 hover:-translate-y-1">
       {/* Top Tag & Actions */}
       <div className="flex items-center justify-between gap-1 mb-2">
         {product.discount > 0 ? (
@@ -26,7 +26,7 @@ export default function ProductCard({ product }: { product: Product }) {
             onClick={() => setIsCompared(!isCompared)}
             title="Add to compare"
             className={`p-1.5 rounded-full text-xs transition-colors ${
-              isCompared ? "text-electronics-primary bg-orange-50" : "text-gray-400 hover:text-gray-600"
+              isCompared ? "text-electronics-primary bg-red-50" : "text-gray-400 hover:text-gray-600"
             }`}
           >
             <Scale className="w-3.5 h-3.5" />
@@ -109,7 +109,7 @@ export default function ProductCard({ product }: { product: Product }) {
             className={`p-2 rounded-lg text-xs font-bold transition-all ${
               isAddedToCart
                 ? "bg-green-600 text-white"
-                : "bg-orange-50 hover:bg-electronics-primary text-electronics-primary hover:text-white"
+                : "bg-red-50 hover:bg-electronics-primary text-electronics-primary hover:text-white"
             }`}
             title="Add to Cart"
           >

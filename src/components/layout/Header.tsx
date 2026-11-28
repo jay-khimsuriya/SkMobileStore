@@ -61,18 +61,12 @@ export default function Header() {
             >
               <Menu className="w-6 h-6" />
             </button>
-            <Link href="/" className="inline-flex focus:outline-none flex-shrink-0">
+            <Link href="/" className="inline-flex items-center focus:outline-none flex-shrink-0">
               <img
-                src="https://izoleapv4-prod-assets.izoleap.com/izoleap_m_31/masters/crm/Poojara-logo-1753099967449.webp"
-                alt="Poojara Telecom"
-                className="max-h-[44px] w-auto object-contain"
-                onError={(e) => {
-                  (e.target as HTMLElement).style.display = "none";
-                }}
+                src="/images/logo/sk-mobile-logo.png"
+                alt="SK Mobile"
+                className="max-h-[48px] w-auto object-contain"
               />
-              <span className="font-black text-2xl tracking-tighter text-black ml-1 hidden sm:inline-block">
-                POOJARA<span className="text-electronics-primary">.</span>
-              </span>
             </Link>
           </div>
 
@@ -233,7 +227,7 @@ export default function Header() {
           </div>
           <button
             onClick={() => setIsPincodeModalOpen(true)}
-            className="w-full flex items-center justify-between text-xs py-1.5 px-2.5 rounded bg-orange-50/80 border border-orange-100 text-gray-800"
+            className="w-full flex items-center justify-between text-xs py-1.5 px-2.5 rounded bg-red-50/80 border border-red-100 text-gray-800"
           >
             <div className="flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-electronics-primary" />
@@ -262,10 +256,9 @@ export default function Header() {
           >
             <button
               onClick={() => setIsAllCategoriesOpen(!isAllCategoriesOpen)}
-              className="flex items-center gap-2.5 text-[14px] xl:text-[15px] font-[600] text-black hover:text-electronics-primary transition-colors py-2"
+              className="flex items-center gap-3 text-[14px] xl:text-[15px] font-[600] text-black hover:text-electronics-primary transition-colors py-2"
               aria-expanded={isAllCategoriesOpen}
             >
-              <Menu className="w-4 h-4 text-electronics-primary" />
               <span>All Categories</span>
               <ChevronDown className={`w-3.5 h-3.5 text-gray-500 transition-transform duration-200 ${isAllCategoriesOpen ? "rotate-180" : ""}`} />
             </button>
@@ -304,17 +297,51 @@ export default function Header() {
           </div>
 
           {/* Horizontal Category Taxonomy Links */}
-          <nav className="flex-1 flex items-center gap-4 xl:gap-6 overflow-x-auto no-scrollbar py-1">
-            {NAVIGATION_CATEGORIES.map((cat) => (
-              <Link
-                key={cat.id}
-                href={`/category/${cat.slug}`}
-                className="whitespace-nowrap text-[13px] xl:text-[14px] font-[500] text-black hover:text-electronics-primary transition-colors"
-              >
-                {cat.title}
-              </Link>
-            ))}
+          <nav className="flex-1 flex items-center gap-6 xl:gap-8 overflow-x-auto no-scrollbar py-1">
+            <Link
+              href="/category/smart-mobile"
+              className="flex items-center gap-1.5 whitespace-nowrap text-[13px] xl:text-[14px] font-[600] text-black hover:text-electronics-primary transition-colors"
+            >
+              <span>Smart Mobile</span>
+              <ChevronDown className="w-3.5 h-3.5 text-gray-400" />
+            </Link>
+            <Link
+              href="/category/ipad-tablets-and-laptops"
+              className="whitespace-nowrap text-[13px] xl:text-[14px] font-[600] text-black hover:text-electronics-primary transition-colors"
+            >
+              Ipad, Tablets & Laptops
+            </Link>
+            <Link
+              href="/category/accessories"
+              className="flex items-center gap-1.5 whitespace-nowrap text-[13px] xl:text-[14px] font-[600] text-black hover:text-electronics-primary transition-colors"
+            >
+              <span>Accessories</span>
+              <ChevronDown className="w-3.5 h-3.5 text-gray-400" />
+            </Link>
+            <Link
+              href="/category/smart-tv-and-audio"
+              className="flex items-center gap-1.5 whitespace-nowrap text-[13px] xl:text-[14px] font-[600] text-black hover:text-electronics-primary transition-colors"
+            >
+              <span>Smart Tv & Audio</span>
+              <ChevronDown className="w-3.5 h-3.5 text-gray-400" />
+            </Link>
+            <Link
+              href="/category/smart-wearables"
+              className="flex items-center gap-1.5 whitespace-nowrap text-[13px] xl:text-[14px] font-[600] text-black hover:text-electronics-primary transition-colors"
+            >
+              <span>Smart Wearables</span>
+              <ChevronDown className="w-3.5 h-3.5 text-gray-400" />
+            </Link>
           </nav>
+
+          {/* Special Offer Animated Badge */}
+          <Link href="/offers" className="flex-shrink-0 ml-4 hidden lg:block hover:opacity-90 transition-opacity">
+            <img
+              src="/images/offer-simply.gif"
+              alt="Special Offer"
+              className="h-7 w-auto object-contain"
+            />
+          </Link>
         </div>
       </div>
 
@@ -332,7 +359,7 @@ export default function Header() {
               </button>
             </div>
             <p className="text-xs text-gray-500 mt-3">
-              Enter your Gujarat pincode to enable 30-minute express delivery from your nearest Poojara Telecom store.
+              Enter your Gujarat pincode to enable 30-minute express delivery from your nearest SK Mobile store.
             </p>
             <div className="mt-4 flex gap-2">
               <input
@@ -355,7 +382,7 @@ export default function Header() {
                 Apply
               </button>
             </div>
-            <div className="mt-4 bg-orange-50 rounded-xl p-3 text-xs text-orange-900 border border-orange-100 flex items-start gap-2">
+            <div className="mt-4 bg-red-50 rounded-xl p-3 text-xs text-red-900 border border-red-100 flex items-start gap-2">
               <Clock className="w-4 h-4 text-electronics-primary flex-shrink-0 mt-0.5" />
               <span>
                 <strong>30-Minute Delivery Available:</strong> Rajkot, Ahmedabad, Surat, Vadodara, Bhavnagar, and Jamnagar.
@@ -402,14 +429,14 @@ export default function Header() {
             <div className="p-4 bg-neutral-900 text-white flex items-center justify-between">
               <div>
                 <p className="text-xs text-gray-400">Welcome to</p>
-                <h3 className="font-extrabold text-base text-white">Poojara Telecom</h3>
+                <h3 className="font-extrabold text-base text-white">SK Mobile</h3>
               </div>
               <button onClick={() => setIsMobileMenuOpen(false)} className="text-gray-400 hover:text-white">
                 <X className="w-6 h-6" />
               </button>
             </div>
 
-            <div className="p-3 bg-orange-50 border-b border-orange-100 flex items-center justify-between">
+            <div className="p-3 bg-red-50 border-b border-red-100 flex items-center justify-between">
               <Link
                 href="/signin"
                 onClick={() => setIsMobileMenuOpen(false)}

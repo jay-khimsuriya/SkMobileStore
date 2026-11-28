@@ -10,13 +10,14 @@ const config: Config = {
     extend: {
       colors: {
         electronics: {
-          primary: "#FF5A00",       // Poojara signature vibrant orange
-          hover: "#E04F00",
-          secondary: "#111827",     // Charcoal near-black
+          primary: "#b71c1c",       // SK Mobile signature Brand Crimson Red
+          hover: "#991b1b",         // Darker Crimson Hover
+          secondary: "#111827",     // Brand Dark Slate Charcoal
+          gold: "#b45309",          // SK Mobile Amber Gold Accent
           muted: "#6B6B6B",
           light: "#F3F4F6",
-          footer: "#001926",        // Deep dark slate
-          sale: "#E7422B",          // Discount badge red
+          footer: "#0f172a",        // Deep dark slate
+          sale: "#dc2626",          // Discount badge red
           border: "#E5E7EB",
         },
       },

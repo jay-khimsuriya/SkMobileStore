@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="bg-neutral-950 border-b border-neutral-800 py-6">
         <div className="max-w-[1320px] mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center md:text-left">
           <div className="flex items-center justify-center md:justify-start gap-3">
-            <div className="w-12 h-12 rounded-full bg-orange-500/10 flex items-center justify-center text-electronics-primary flex-shrink-0">
+            <div className="w-12 h-12 rounded-full bg-electronics-primary/10 flex items-center justify-center text-electronics-primary flex-shrink-0">
               <Truck className="w-6 h-6" />
             </div>
             <div>
@@ -18,7 +18,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="flex items-center justify-center md:justify-start gap-3">
-            <div className="w-12 h-12 rounded-full bg-orange-500/10 flex items-center justify-center text-electronics-primary flex-shrink-0">
+            <div className="w-12 h-12 rounded-full bg-electronics-primary/10 flex items-center justify-center text-electronics-primary flex-shrink-0">
               <ShieldCheck className="w-6 h-6" />
             </div>
             <div>
@@ -27,7 +27,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="flex items-center justify-center md:justify-start gap-3">
-            <div className="w-12 h-12 rounded-full bg-orange-500/10 flex items-center justify-center text-electronics-primary flex-shrink-0">
+            <div className="w-12 h-12 rounded-full bg-electronics-primary/10 flex items-center justify-center text-electronics-primary flex-shrink-0">
               <Headphones className="w-6 h-6" />
             </div>
             <div>
@@ -36,7 +36,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="flex items-center justify-center md:justify-start gap-3">
-            <div className="w-12 h-12 rounded-full bg-orange-500/10 flex items-center justify-center text-electronics-primary flex-shrink-0">
+            <div className="w-12 h-12 rounded-full bg-electronics-primary/10 flex items-center justify-center text-electronics-primary flex-shrink-0">
               <MessageCircle className="w-6 h-6" />
             </div>
             <div>
@@ -54,24 +54,21 @@ export default function Footer() {
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-2">
               <img
-                src="https://izoleapv4-prod-assets.izoleap.com/izoleap_m_31/masters/crm/Poojara-logo-1753099967449.webp"
-                alt="Poojara Telecom"
-                className="h-10 w-auto object-contain brightness-0 invert"
-                onError={(e) => {
-                  (e.target as HTMLElement).style.display = "none";
-                }}
+                src="/images/logo/sk-mobile-logo.png"
+                alt="SK Mobile"
+                className="h-10 w-auto object-contain rounded bg-white p-0.5"
               />
               <span className="font-extrabold text-2xl tracking-tight text-white">
-                POOJARA<span className="text-electronics-primary">.</span>
+                SK MOBILE<span className="text-electronics-primary">.</span>
               </span>
             </div>
             <p className="text-xs text-gray-400 leading-relaxed max-w-sm">
-              Poojara Telecom is Gujarat's premier mobile & electronics retail chain with over 250+ authorized stores. Providing genuine smartphones, tablets, wearables, accessories, and instant 30-minute delivery.
+              SK Mobile is Gujarat&apos;s premier mobile &amp; electronics retail network with authorized retail branches. Providing genuine smartphones, tablets, wearables, accessories, and instant 30-minute delivery.
             </p>
             <div className="space-y-2 text-xs text-gray-400">
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-electronics-primary flex-shrink-0 mt-0.5" />
-                <span>Poojara Heights, 150 Feet Ring Road, Near Indira Circle, Rajkot, Gujarat 360005</span>
+                <span>SK Mobile Hub, Rajkot, Gujarat 360005</span>
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-electronics-primary flex-shrink-0" />
@@ -79,7 +76,7 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-electronics-primary flex-shrink-0" />
-                <span>support@poojaratele.com</span>
+                <span>support@skmobile.com</span>
               </div>
             </div>
           </div>
@@ -174,7 +171,7 @@ export default function Footer() {
 
         {/* Payment Partners & Copyright Bar */}
         <div className="mt-12 pt-6 border-t border-neutral-800 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-500">
-          <p>© 2026 Poojara Telecom Pvt. Ltd. All Rights Reserved. Reference Replica Prototype.</p>
+          <p>© 2026 SK Mobile Pvt. Ltd. All Rights Reserved.</p>
           <div className="flex items-center gap-3 text-gray-400">
             <span className="font-semibold text-gray-300">100% Secure Payments:</span>
             <span className="px-2 py-0.5 rounded bg-neutral-800 text-[10px] font-bold">UPI</span>

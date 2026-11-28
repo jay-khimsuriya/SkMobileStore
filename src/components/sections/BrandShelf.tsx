@@ -69,15 +69,15 @@ export default function BrandShelf({
         </div>
       </div>
 
-      {/* Main Grid: Left Vertical Banner (25%) + Right Products Carousel (75%) */}
-      <div className="grid grid-cols-1 lg:grid-cols-4 gap-4 items-stretch">
+      {/* Main Grid: Left Vertical Banner (4/12) + Right Products Carousel (8/12) */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-stretch">
         {/* Left Feature Banner */}
-        <div className="lg:col-span-1 rounded-2xl overflow-hidden shadow-sm relative group bg-gradient-to-br from-gray-900 to-black flex-shrink-0">
+        <div className="lg:col-span-4 hidden md:block rounded-xl overflow-hidden shadow-sm relative group bg-white flex-shrink-0">
           <Link href={bannerLink} className="block w-full h-full">
             <img
               src={bannerImage}
               alt={`${brandName} promotion`}
-              className="w-full h-full object-cover min-h-[160px] lg:min-h-[380px] transition-transform duration-500 group-hover:scale-105"
+              className="w-full h-full object-cover min-h-[380px] max-h-[460px] transition-transform duration-500 group-hover:scale-105"
               onError={(e) => {
                 (e.target as HTMLImageElement).src =
                   "https://images.unsplash.com/photo-1616469829941-c7200edec809?w=600&auto=format&fit=crop&q=60";
@@ -87,15 +87,15 @@ export default function BrandShelf({
         </div>
 
         {/* Right Product Cards Horizontal Carousel */}
-        <div className="lg:col-span-3 relative">
+        <div className="col-span-1 lg:col-span-8 relative">
           <div
             ref={scrollContainerRef}
-            className="flex gap-2.5 sm:gap-3 overflow-x-auto no-scrollbar scroll-smooth py-1 snap-x snap-mandatory"
+            className="flex gap-3 overflow-x-auto no-scrollbar scroll-smooth py-1 snap-x snap-mandatory"
           >
             {products.map((product) => (
               <div
                 key={product.id}
-                className="w-[165px] sm:w-[195px] md:w-[220px] lg:w-[235px] flex-shrink-0 flex snap-start"
+                className="w-[185px] sm:w-[205px] md:w-[225px] flex-shrink-0 flex snap-start"
               >
                 <ProductCard product={product} />
               </div>

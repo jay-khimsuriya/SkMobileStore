@@ -3,8 +3,10 @@
 @tailwind utilities;
 
 :root {
-  --primary-color: #FF5A00;
+  --primary-color: #b71c1c;
+  --primary-hover: #991b1b;
   --secondary-color: #111827;
+  --accent-gold: #b45309;
   --background-color: #FFFFFF;
 }
 

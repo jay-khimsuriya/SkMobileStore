@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Buy Latest Mobile Phones, Electronics & Mobile Accessories – 30-Min Delivery | Poojara Telecom",
-  description: "Shop top-brand Mobile Phones, Smartphones, Electronics, ACs & Mobile Accessories online. Enjoy 30-min delivery from your nearest Poojara Telecom store.",
+  title: "Buy Latest Mobile Phones, Electronics & Mobile Accessories – 30-Min Delivery | SK Mobile",
+  description: "Shop top-brand Mobile Phones, Smartphones, Electronics, ACs & Mobile Accessories online. Enjoy 30-min delivery from your nearest SK Mobile store.",
 };
 
 export default function RootLayout({
@@ -21,7 +21,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="min-h-screen flex flex-col bg-white text-gray-900 font-nunito antialiased selection:bg-orange-500 selection:text-white">
+      <body className="min-h-screen flex flex-col bg-white text-gray-900 font-nunito antialiased selection:bg-electronics-primary selection:text-white">
         {children}
       </body>
     </html>
