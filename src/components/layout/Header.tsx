@@ -73,12 +73,12 @@ export default function Header() {
           {/* Delivery Location Selector */}
           <button
             onClick={() => setIsPincodeModalOpen(true)}
-            className="hidden xl:flex items-center gap-2 text-left py-1 px-2.5 rounded hover:bg-gray-50 transition-colors"
+            className="hidden xl:flex items-center gap-2 text-left py-1 px-2.5 rounded hover:bg-blue-50/60 transition-colors"
           >
             <MapPin className="w-4 h-4 text-electronics-primary flex-shrink-0" />
             <div className="text-xs">
               <span className="text-electronics-primary font-semibold block leading-tight">Delivery to</span>
-              <span className="font-extrabold text-gray-900 block leading-tight">{pincode}</span>
+              <span className="font-extrabold text-electronics-secondary block leading-tight">{pincode}</span>
             </div>
             <ChevronDown className="w-3.5 h-3.5 text-gray-400" />
           </button>
@@ -227,13 +227,13 @@ export default function Header() {
           </div>
           <button
             onClick={() => setIsPincodeModalOpen(true)}
-            className="w-full flex items-center justify-between text-xs py-1.5 px-2.5 rounded bg-red-50/80 border border-red-100 text-gray-800"
+            className="w-full flex items-center justify-between text-xs py-1.5 px-2.5 rounded bg-blue-50/80 border border-blue-100 text-gray-800"
           >
             <div className="flex items-center gap-1.5">
               <MapPin className="w-3.5 h-3.5 text-electronics-primary" />
               <span className="text-gray-600">Deliver to:</span>
-              <strong className="text-gray-900">{pincode}</strong>
-              <span className="text-[10px] bg-green-100 text-green-800 px-1.5 py-0.2 rounded font-semibold ml-1">30-Min</span>
+              <strong className="text-electronics-secondary">{pincode}</strong>
+              <span className="text-[10px] bg-green-100 text-[#16A34A] px-1.5 py-0.2 rounded font-semibold ml-1">30-Min</span>
             </div>
             <span className="text-[11px] text-electronics-primary font-bold">Change</span>
           </button>
@@ -382,10 +382,10 @@ export default function Header() {
                 Apply
               </button>
             </div>
-            <div className="mt-4 bg-red-50 rounded-xl p-3 text-xs text-red-900 border border-red-100 flex items-start gap-2">
+            <div className="mt-4 bg-blue-50 rounded-xl p-3 text-xs text-blue-950 border border-blue-100 flex items-start gap-2">
               <Clock className="w-4 h-4 text-electronics-primary flex-shrink-0 mt-0.5" />
               <span>
-                <strong>30-Minute Delivery Available:</strong> Rajkot, Ahmedabad, Surat, Vadodara, Bhavnagar, and Jamnagar.
+                <strong className="text-[#16A34A]">30-Minute Delivery Available:</strong> Rajkot, Ahmedabad, Surat, Vadodara, Bhavnagar, and Jamnagar.
               </span>
             </div>
           </div>
@@ -436,7 +436,7 @@ export default function Header() {
               </button>
             </div>
 
-            <div className="p-3 bg-red-50 border-b border-red-100 flex items-center justify-between">
+            <div className="p-3 bg-blue-50 border-b border-blue-100 flex items-center justify-between">
               <Link
                 href="/signin"
                 onClick={() => setIsMobileMenuOpen(false)}

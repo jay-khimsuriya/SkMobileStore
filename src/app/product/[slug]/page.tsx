@@ -91,7 +91,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ slug: 
             {/* Main Image Display with Aspect Square */}
             <div className="flex-1 w-full bg-gray-50 rounded-2xl border border-gray-200 p-6 relative overflow-hidden flex items-center justify-center aspect-square">
               {product.discount > 0 && (
-                <span className="absolute top-4 left-4 bg-red-600 text-white text-xs font-black px-2.5 py-1 rounded-full uppercase tracking-wider z-10">
+                <span className="absolute top-4 left-4 bg-[#F97316] text-white text-xs font-black px-2.5 py-1 rounded-full uppercase tracking-wider z-10">
                   {product.discount}% OFF
                 </span>
               )}
@@ -147,7 +147,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ slug: 
                   </span>
                 )}
                 {product.discount > 0 && (
-                  <span className="text-sm font-extrabold text-red-600">
+                  <span className="text-sm font-extrabold text-[#F97316]">
                     Save ₹{(product.mrp - product.price).toLocaleString("en-IN")} ({product.discount}%)
                   </span>
                 )}

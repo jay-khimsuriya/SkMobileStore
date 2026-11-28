@@ -681,7 +681,7 @@ export default function HomePage() {
           href="https://wa.link/5qjjit"
           target="_blank"
           rel="noreferrer"
-          className="w-12 h-12 rounded-full bg-[#25D366] hover:bg-[#20ba59] text-white shadow-xl flex items-center justify-center transition-transform hover:scale-110"
+          className="w-12 h-12 rounded-full bg-[#16A34A] hover:bg-[#15803d] text-white shadow-xl flex items-center justify-center transition-transform hover:scale-110"
           aria-label="WhatsApp Support"
         >
           <MessageCircle className="w-6 h-6 fill-current" />

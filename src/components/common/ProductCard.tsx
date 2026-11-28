@@ -11,11 +11,11 @@ export default function ProductCard({ product }: { product: Product }) {
   const [isAddedToCart, setIsAddedToCart] = useState(false);
 
   return (
-    <div className="group relative bg-white border border-gray-200 rounded-xl p-3 flex flex-col justify-between transition-all duration-300 hover:shadow-xl hover:border-red-200 hover:-translate-y-1">
+    <div className="group relative bg-white border border-gray-200 rounded-xl p-3 flex flex-col justify-between transition-all duration-300 hover:shadow-xl hover:border-blue-200 hover:-translate-y-1">
       {/* Top Tag & Actions */}
       <div className="flex items-center justify-between gap-1 mb-2">
         {product.discount > 0 ? (
-          <span className="bg-red-600 text-white text-[10px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider">
+          <span className="bg-[#F97316] text-white text-[10px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider">
             {product.discount}% OFF
           </span>
         ) : (
@@ -26,7 +26,7 @@ export default function ProductCard({ product }: { product: Product }) {
             onClick={() => setIsCompared(!isCompared)}
             title="Add to compare"
             className={`p-1.5 rounded-full text-xs transition-colors ${
-              isCompared ? "text-electronics-primary bg-red-50" : "text-gray-400 hover:text-gray-600"
+              isCompared ? "text-electronics-primary bg-blue-50" : "text-gray-400 hover:text-gray-600"
             }`}
           >
             <Scale className="w-3.5 h-3.5" />
@@ -35,7 +35,7 @@ export default function ProductCard({ product }: { product: Product }) {
             onClick={() => setIsWishlisted(!isWishlisted)}
             title="Wishlist"
             className={`p-1.5 rounded-full text-xs transition-colors ${
-              isWishlisted ? "text-red-600 bg-red-50" : "text-gray-400 hover:text-red-500"
+              isWishlisted ? "text-electronics-primary bg-blue-50" : "text-gray-400 hover:text-electronics-primary"
             }`}
           >
             <Heart className={`w-3.5 h-3.5 ${isWishlisted ? "fill-current" : ""}`} />
@@ -108,8 +108,8 @@ export default function ProductCard({ product }: { product: Product }) {
             }}
             className={`p-2 rounded-lg text-xs font-bold transition-all ${
               isAddedToCart
-                ? "bg-green-600 text-white"
-                : "bg-red-50 hover:bg-electronics-primary text-electronics-primary hover:text-white"
+                ? "bg-[#16A34A] text-white"
+                : "bg-blue-50 hover:bg-electronics-primary text-electronics-primary hover:text-white"
             }`}
             title="Add to Cart"
           >

@@ -10,14 +10,15 @@ const config: Config = {
     extend: {
       colors: {
         electronics: {
-          primary: "#b71c1c",       // SK Mobile signature Brand Crimson Red
-          hover: "#991b1b",         // Darker Crimson Hover
-          secondary: "#111827",     // Brand Dark Slate Charcoal
-          gold: "#b45309",          // SK Mobile Amber Gold Accent
+          primary: "#1565C0",       // SK Mobile Blue Primary (Dominant)
+          hover: "#0D47A1",         // SK Mobile Dark Blue Hover
+          secondary: "#171717",     // SK Mobile Black Structural (Secondary)
+          accentGreen: "#16A34A",   // SK Mobile Supporting Accent Green (WhatsApp, Positive)
+          accentOrange: "#F97316",  // SK Mobile Supporting Accent Orange (Discounts, Deals)
           muted: "#6B6B6B",
           light: "#F3F4F6",
-          footer: "#0f172a",        // Deep dark slate
-          sale: "#dc2626",          // Discount badge red
+          footer: "#171717",        // SK Mobile Structural Black Footer
+          sale: "#F97316",          // Discount badge orange
           border: "#E5E7EB",
         },
       },

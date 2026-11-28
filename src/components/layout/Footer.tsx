@@ -159,7 +159,7 @@ export default function Footer() {
                   href="https://wa.link/5qjjit"
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 text-green-400 hover:text-green-300 font-bold mt-2"
+                  className="inline-flex items-center gap-1.5 text-[#16A34A] hover:text-green-400 font-bold mt-2"
                 >
                   <MessageCircle className="w-4 h-4" />
                   Chat on WhatsApp
