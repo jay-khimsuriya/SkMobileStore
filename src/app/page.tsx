@@ -51,14 +51,14 @@ export default function HomePage() {
         {/* SECTION 01: HERO MEGA BANNER                              */}
         {/* ========================================================= */}
         <section className="w-full lg:mb-[1px] mb-1">
-          <Link href="/category/smart-mobile" className="block relative w-full aspect-[1942/809] overflow-hidden">
+          <Link href="/category/smart-mobile" className="block relative w-full aspect-[1600/664] overflow-hidden">
             <img
-              src="/images/banners/sk_mobile_premium_phones_and_service.webp"
-              alt="SK Mobile - Premium Phones and Service"
+              src="/images/banners/sk_mobile_hero_banner.webp"
+              alt="SK Mobile - Premium Phones & Service"
               className="w-full h-full object-contain sm:object-cover"
               onError={(e) => {
                 (e.target as HTMLImageElement).src =
-                  "/SK Mobile_ Premium Phones and Service.png";
+                  "/images/banners/sk_mobile_hero_banner.jpg";
               }}
             />
           </Link>
