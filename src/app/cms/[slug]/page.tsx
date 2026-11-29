@@ -12,12 +12,12 @@ const CMS_CONTENT: Record<
 > = {
   "privacy-policy": {
     title: "Privacy Policy",
-    subtitle: "How Poojara Telecom protects and manages your personal information",
+    subtitle: "How SK Mobile protects and manages your personal information",
     icon: ShieldCheck,
     sections: [
       {
         heading: "1. Data Collection & Usage",
-        text: "Poojara Telecom collects personal details including customer name, mobile contact, delivery address, and pincode solely for order fulfillment, dispatching 30-minute local deliveries from Gujarat retail stores, and providing warranty documentation.",
+        text: "SK Mobile collects personal details including customer name, mobile contact, delivery address, and pincode solely for order fulfillment, dispatching 30-minute local deliveries from Gujarat retail stores, and providing warranty documentation.",
       },
       {
         heading: "2. Payment Security",
@@ -36,7 +36,7 @@ const CMS_CONTENT: Record<
     sections: [
       {
         heading: "1. Retail Store Fulfillment",
-        text: "Orders placed on Poojara Telecom are fulfilled directly by the nearest authorized Poojara retail branch in Gujarat. Stock availability is verified in real-time.",
+        text: "Orders placed on SK Mobile are fulfilled directly by the nearest authorized SK Mobile retail branch in Gujarat. Stock availability is verified in real-time.",
       },
       {
         heading: "2. Product Authenticity",
@@ -70,7 +70,7 @@ const CMS_CONTENT: Record<
     sections: [
       {
         heading: "1. 30-Minute Express Store Delivery",
-        text: "Express 30-minute delivery applies to confirmed orders within a designated 8km delivery radius of an operational Poojara Telecom store in Gujarat between 10:30 AM and 8:30 PM.",
+        text: "Express 30-minute delivery applies to confirmed orders within a designated 8km delivery radius of an operational SK Mobile store in Gujarat between 10:30 AM and 8:30 PM.",
       },
       {
         heading: "2. Standard Shipping",
@@ -79,13 +79,13 @@ const CMS_CONTENT: Record<
     ],
   },
   "about-us": {
-    title: "About Poojara Telecom",
+    title: "About SK Mobile",
     subtitle: "Gujarat's trusted mobile retail chain since 1994",
     icon: Info,
     sections: [
       {
         heading: "Our Journey",
-        text: "Founded with a vision to deliver genuine technology and reliable customer care, Poojara Telecom has grown into Gujarat's largest multi-brand mobile and electronics retail chain with over 250+ stores.",
+        text: "Founded with a vision to deliver genuine technology and reliable customer care, SK Mobile has grown into Gujarat's largest multi-brand mobile and electronics retail chain with over 250+ stores.",
       },
       {
         heading: "Authorized Multi-Brand Retailer",
@@ -108,7 +108,7 @@ const CMS_CONTENT: Record<
       },
       {
         heading: "Official Channels",
-        text: "Follow Poojara Telecom on Instagram (@poojaratelecom), Facebook, YouTube, LinkedIn, and WhatsApp for verified news and contests.",
+        text: "Follow SK Mobile on Instagram (@skmobile), Facebook, YouTube, LinkedIn, and WhatsApp for verified news and contests.",
       },
     ],
   },
@@ -120,12 +120,12 @@ export default function CMSPage({ params }: { params: Promise<{ slug: string }> 
 
   const content = CMS_CONTENT[slug] || {
     title: slug.replace(/-/g, " ").replace(/\b\w/g, (l) => l.toUpperCase()),
-    subtitle: "Official Poojara Telecom Information",
+    subtitle: "Official SK Mobile Information",
     icon: FileText,
     sections: [
       {
         heading: "Information",
-        text: "This document outlines the standard retail guidelines and operational policies of Poojara Telecom Pvt. Ltd.",
+        text: "This document outlines the standard retail guidelines and operational policies of SK Mobile Pvt. Ltd.",
       },
     ],
   };

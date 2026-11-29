@@ -314,7 +314,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ slug: 
 
             {activeTab === "details" && (
               <p className="text-xs text-gray-600 leading-relaxed max-w-2xl">
-                Experience ultra-fast 5G connectivity and superior display fidelity with the {product.name}. Designed for seamless multitasking, professional photography, and long-lasting all-day battery life. Includes 1-year official brand warranty and guaranteed local service support from Poojara Telecom stores across Gujarat.
+                Experience ultra-fast 5G connectivity and superior display fidelity with the {product.name}. Designed for seamless multitasking, professional photography, and long-lasting all-day battery life. Includes 1-year official brand warranty and guaranteed local service support from SK Mobile stores across Gujarat.
               </p>
             )}
 
@@ -329,7 +329,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ slug: 
 
             {activeTab === "disclaimer" && (
               <p className="text-xs text-gray-500 leading-relaxed max-w-2xl">
-                Product images, specifications, and prices are subject to change without notice. All brand names and trademarks belong to their respective owners. Poojara Telecom is an authorized multi-brand retailer.
+                Product images, specifications, and prices are subject to change without notice. All brand names and trademarks belong to their respective owners. SK Mobile is an authorized multi-brand retailer.
               </p>
             )}
           </div>

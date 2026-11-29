@@ -50,7 +50,7 @@ export default function OrdersPage() {
                 <h4 className="text-xs font-bold text-gray-900">
                   ONEPLUS 15 5G 12/256GB MOBILE PHONE INFINITE BLACK
                 </h4>
-                <p className="text-xs text-gray-500 mt-0.5">Fulfilled by: Poojara Heights Flagship, Rajkot</p>
+                <p className="text-xs text-gray-500 mt-0.5">Fulfilled by: SK Mobile Hub Flagship, Rajkot</p>
                 <div className="text-sm font-black text-gray-900 mt-1">₹85,999.00</div>
               </div>
             </div>

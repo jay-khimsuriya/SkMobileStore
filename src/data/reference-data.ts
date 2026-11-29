@@ -510,16 +510,16 @@ export const PRODUCTS_CATALOG: Product[] = [
 export const STORE_LOCATIONS: StoreLocation[] = [
   {
     id: "s1",
-    name: "Poojara Telecom Corporate & Mega Store",
+    name: "SK Mobile Corporate & Mega Store",
     city: "Rajkot",
-    address: "Poojara Heights, 150 Feet Ring Road, Near Indira Circle, Rajkot, Gujarat 360005",
+    address: "SK Mobile Hub, 150 Feet Ring Road, Near Indira Circle, Rajkot, Gujarat 360005",
     phone: "+91 99099 12345",
     timing: "10:00 AM - 9:30 PM (All 7 Days)",
     isExpressDelivery: true,
   },
   {
     id: "s2",
-    name: "Poojara Telecom CG Road Flagship",
+    name: "SK Mobile CG Road Flagship",
     city: "Ahmedabad",
     address: "Shop 1-4, Ground Floor, Supermall, Near Municipal Market, CG Road, Ahmedabad 380009",
     phone: "+91 99099 23456",
@@ -528,7 +528,7 @@ export const STORE_LOCATIONS: StoreLocation[] = [
   },
   {
     id: "s3",
-    name: "Poojara Telecom Ghod Dod Road",
+    name: "SK Mobile Ghod Dod Road",
     city: "Surat",
     address: "Near Kakadiya Complex, Ghod Dod Road, Athwa, Surat, Gujarat 395007",
     phone: "+91 99099 34567",
@@ -537,7 +537,7 @@ export const STORE_LOCATIONS: StoreLocation[] = [
   },
   {
     id: "s4",
-    name: "Poojara Telecom Alkapuri Store",
+    name: "SK Mobile Alkapuri Store",
     city: "Vadodara",
     address: "Opp. Circuit House, Alkapuri, Vadodara, Gujarat 390007",
     phone: "+91 99099 45678",
@@ -546,7 +546,7 @@ export const STORE_LOCATIONS: StoreLocation[] = [
   },
   {
     id: "s5",
-    name: "Poojara Telecom Waghawadi Road",
+    name: "SK Mobile Waghawadi Road",
     city: "Bhavnagar",
     address: "Plot 12, Near Takhteshwar Temple, Waghawadi Road, Bhavnagar 364002",
     phone: "+91 99099 56789",

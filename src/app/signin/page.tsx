@@ -77,7 +77,7 @@ export default function SignInPage() {
 
               <div className="text-center text-[11px] text-gray-400 pt-2 flex items-center justify-center gap-1">
                 <ShieldCheck className="w-3.5 h-3.5 text-green-600" />
-                <span>By continuing, you agree to Poojara Telecom Terms & Privacy</span>
+                <span>By continuing, you agree to SK Mobile Terms & Privacy</span>
               </div>
             </form>
           ) : (

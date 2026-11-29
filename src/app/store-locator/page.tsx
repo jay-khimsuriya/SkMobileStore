@@ -39,7 +39,7 @@ export default function StoreLocatorPage() {
             Discover Our Store Locator List in Cities
           </h1>
           <p className="text-xs text-gray-500 mt-1">
-            Find your nearest Poojara Telecom store for hands-on phone trials, instant 30-min delivery, and repair support.
+            Find your nearest SK Mobile store for hands-on phone trials, instant 30-min delivery, and repair support.
           </p>
         </div>
 
@@ -140,7 +140,7 @@ export default function StoreLocatorPage() {
           {/* Interactive Map Embed */}
           <div className="sticky top-24 rounded-2xl overflow-hidden border border-gray-200 shadow-sm aspect-[4/3] bg-gray-100">
             <iframe
-              title="Poojara Telecom Store Map"
+              title="SK Mobile Store Map"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d118147.68202047385!2d70.73889445214844!3d22.273630800000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3959c98ac71cdf0f%3A0x868b4498305f6e85!2sPoojara%20Telecom!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
               width="100%"
               height="100%"

@@ -53,8 +53,8 @@ export default function HomePage() {
         <section className="w-full lg:mb-[1px] mb-1">
           <Link href="/category/smart-mobile" className="block relative w-full aspect-[1920/800] overflow-hidden">
             <img
-              src="https://izoleapv4-prod-assets.izoleap.com/izoleap_m_31/pims/feeds/web/-0-1778657726946.webp"
-              alt="Flagship Smartphone Banner"
+              src="/images/banners/sk_hero_mega_banner.webp"
+              alt="SK Mobile - Your Tech. Our Trust. Flagship Smartphones"
               className="w-full h-full object-cover"
               onError={(e) => {
                 (e.target as HTMLImageElement).src =
@@ -70,8 +70,8 @@ export default function HomePage() {
         <section className="w-full lg:mb-[1px] mb-1">
           <Link href="/category/smart-mobile" className="block relative w-full aspect-[1920/400] overflow-hidden">
             <img
-              src="https://izoleapv4-prod-assets.izoleap.com/izoleap_m_31/pims/feeds/web/-0-1789974946874.webp"
-              alt="Special Upgrade Offer"
+              src="/images/banners/sk_promo_strip.webp"
+              alt="SK Mobile Special Upgrade Deals"
               className="w-full h-full object-cover"
               onError={(e) => {
                 (e.target as HTMLImageElement).src =
@@ -99,8 +99,8 @@ export default function HomePage() {
             </Link>
             <Link href="/category/accessories" className="block relative w-full aspect-[1920/400]">
               <img
-                src="https://izoleapv4-prod-assets.izoleap.com/izoleap_m_31/pims/feeds/web/-0-1785742989223.webp"
-                alt="Accessories Super Sale"
+                src="/images/banners/sk_samsung_fold.webp"
+                alt="Galaxy Z Fold8 at SK Mobile"
                 className="w-full h-full object-cover"
                 onError={(e) => {
                   (e.target as HTMLImageElement).src =
@@ -110,8 +110,8 @@ export default function HomePage() {
             </Link>
             <Link href="/category/smart-tv-and-audio" className="block relative w-full aspect-[1920/400]">
               <img
-                src="https://izoleapv4-prod-assets.izoleap.com/izoleap_m_31/pims/feeds/web/-2-1785759842127.webp"
-                alt="Smart Entertainment Deals"
+                src="/images/banners/sk_samsung_flip.webp"
+                alt="Galaxy Z Flip8 at SK Mobile"
                 className="w-full h-full object-cover"
                 onError={(e) => {
                   (e.target as HTMLImageElement).src =
@@ -221,8 +221,8 @@ export default function HomePage() {
         <section className="w-full lg:mb-[1px] mb-1">
           <Link href="/category/smart-mobile" className="block relative w-full aspect-[1920/400] overflow-hidden">
             <img
-              src="https://izoleapv4-prod-assets.izoleap.com/izoleap_m_31/pims/feeds/web/-0-1789975117916.webp"
-              alt="Promotional Strip 1"
+              src="/images/banners/sk_promo_strip.webp"
+              alt="SK Mobile Promotional Strip 1"
               className="w-full h-full object-cover"
               onError={(e) => {
                 (e.target as HTMLImageElement).src =
@@ -368,8 +368,8 @@ export default function HomePage() {
         <section className="w-full lg:mb-[1px] mb-1">
           <Link href="/category/accessories" className="block relative w-full aspect-[1920/400] overflow-hidden">
             <img
-              src="https://izoleapv4-prod-assets.izoleap.com/izoleap_m_31/pims/feeds/web/-0-1789975153409.webp"
-              alt="Device Protection"
+              src="/images/banners/sk_promo_strip.webp"
+              alt="SK Mobile Device Protection & Upgrade"
               className="w-full h-full object-cover"
               onError={(e) => {
                 (e.target as HTMLImageElement).src =
@@ -402,8 +402,8 @@ export default function HomePage() {
         <section className="w-full lg:mb-[1px] mb-1">
           <Link href="/store-locator" className="block relative w-full aspect-[1920/400] overflow-hidden">
             <img
-              src="https://izoleapv4-prod-assets.izoleap.com/izoleap_m_31/pims/feeds/web/-0-1782980769391.webp"
-              alt="Visit Your Nearest Store"
+              src="/images/banners/sk_store_locator_banner.webp"
+              alt="Visit Your Nearest SK Mobile Store"
               className="w-full h-full object-cover"
               onError={(e) => {
                 (e.target as HTMLImageElement).src =

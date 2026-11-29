@@ -45,10 +45,10 @@ export default function ContactUsPage() {
               </span>
               <h4 className="font-bold text-sm text-gray-900 flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-electronics-primary" />
-                Poojara Telecom Corporate Office
+                SK Mobile Corporate Office
               </h4>
               <p className="text-xs text-gray-600 leading-relaxed">
-                Poojara Heights, 150 Feet Ring Road, Near Indira Circle, Rajkot, Gujarat 360005, India.
+                SK Mobile Hub, 150 Feet Ring Road, Near Indira Circle, Rajkot, Gujarat 360005, India.
               </p>
             </div>
 
@@ -63,7 +63,7 @@ export default function ContactUsPage() {
                 </div>
                 <div className="flex items-center gap-2">
                   <Mail className="w-4 h-4 text-electronics-primary" />
-                  <span>Email: support@poojaratele.com</span>
+                  <span>Email: support@skmobile.com</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <MessageCircle className="w-4 h-4 text-green-600" />
