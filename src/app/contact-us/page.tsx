@@ -45,10 +45,10 @@ export default function ContactUsPage() {
               </span>
               <h4 className="font-bold text-sm text-gray-900 flex items-center gap-2">
                 <MapPin className="w-4 h-4 text-electronics-primary" />
-                SK Mobile Corporate Office
+                SK Mobile — Ambawadi, Ahmedabad
               </h4>
               <p className="text-xs text-gray-600 leading-relaxed">
-                SK Mobile Hub, 150 Feet Ring Road, Near Indira Circle, Rajkot, Gujarat 360005, India.
+                Mini Municipal Market, Bhudarpura Road, Opp. Chandan Medical Store, Ambawadi, Ahmedabad, Gujarat 380006, India.
               </p>
             </div>
 
@@ -59,7 +59,7 @@ export default function ContactUsPage() {
               <div className="text-xs text-gray-700 space-y-2">
                 <div className="flex items-center gap-2">
                   <Phone className="w-4 h-4 text-electronics-primary" />
-                  <span>Call: +91 99099 12345 (10 AM to 9 PM)</span>
+                  <span>Call: +91 76982 84230 (8 AM to 10 PM)</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Mail className="w-4 h-4 text-electronics-primary" />

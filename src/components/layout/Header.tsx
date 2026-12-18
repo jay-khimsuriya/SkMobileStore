@@ -20,7 +20,7 @@ export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isPincodeModalOpen, setIsPincodeModalOpen] = useState(false);
-  const [pincode, setPincode] = useState("360005");
+  const [pincode, setPincode] = useState("380006");
   const [tempPincode, setTempPincode] = useState("");
   const [searchQuery, setSearchQuery] = useState("");
   const [isSearchFocused, setIsSearchFocused] = useState(false);
@@ -453,7 +453,7 @@ export default function Header() {
                 className="flex items-center gap-2 py-2 px-3 text-xs text-gray-700"
               >
                 <Phone className="w-4 h-4 text-electronics-primary" />
-                <span>Helpline: +91 99099 12345</span>
+                <span>Helpline: +91 76982 84230</span>
               </Link>
             </div>
           </div>

@@ -68,11 +68,11 @@ export default function Footer() {
             <div className="space-y-2 text-xs text-gray-400">
               <div className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-electronics-primary flex-shrink-0 mt-0.5" />
-                <span>SK Mobile Hub, Rajkot, Gujarat 360005</span>
+                <span>Mini Municipal Market, Bhudarpura Road, Ambawadi, Ahmedabad, Gujarat 380006</span>
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-electronics-primary flex-shrink-0" />
-                <span>Customer Care: +91 99099 12345 (10 AM - 9 PM)</span>
+                <span>Customer Care: +91 76982 84230 (8 AM - 10 PM)</span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-electronics-primary flex-shrink-0" />
