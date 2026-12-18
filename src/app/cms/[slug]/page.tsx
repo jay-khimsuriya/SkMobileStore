@@ -125,7 +125,7 @@ export default function CMSPage({ params }: { params: Promise<{ slug: string }> 
     sections: [
       {
         heading: "Information",
-        text: "This document outlines the standard retail guidelines and operational policies of SK Mobile Pvt. Ltd.",
+        text: "This document outlines the standard retail guidelines and operational policies of S K Mobile Store.",
       },
     ],
   };

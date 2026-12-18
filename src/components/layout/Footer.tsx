@@ -171,7 +171,7 @@ export default function Footer() {
 
         {/* Payment Partners & Copyright Bar */}
         <div className="mt-12 pt-6 border-t border-neutral-800 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-gray-500">
-          <p>© 2026 SK Mobile Pvt. Ltd. All Rights Reserved.</p>
+          <p>© 2026 S K Mobile Store. All Rights Reserved.</p>
           <div className="flex items-center gap-3 text-gray-400">
             <span className="font-semibold text-gray-300">100% Secure Payments:</span>
             <span className="px-2 py-0.5 rounded bg-neutral-800 text-[10px] font-bold">UPI</span>
