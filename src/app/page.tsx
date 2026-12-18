@@ -243,7 +243,7 @@ export default function HomePage() {
         <section className="w-full my-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {/* Mobile Repair Card */}
-            <div className="bg-[#171717] text-white rounded-2xl p-6 sm:p-8 flex flex-col justify-between border-t-4 border-[#1565C0] shadow-sm">
+            <div className="bg-[#171717] text-white rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-sm">
               <div>
                 <div className="inline-flex items-center gap-2 bg-[#1565C0] text-white text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
                   <Wrench className="w-3.5 h-3.5" />
@@ -286,7 +286,7 @@ export default function HomePage() {
             </div>
 
             {/* Mobile Buy Back Card */}
-            <div className="bg-blue-50/70 border border-blue-200 rounded-2xl p-6 sm:p-8 flex flex-col justify-between border-t-4 border-[#F97316] shadow-sm">
+            <div className="bg-blue-50/70 border border-blue-200 rounded-2xl p-6 sm:p-8 flex flex-col justify-between shadow-sm">
               <div>
                 <div className="inline-flex items-center gap-2 bg-[#F97316] text-white text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
                   <RefreshCw className="w-3.5 h-3.5" />
