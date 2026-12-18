@@ -298,40 +298,18 @@ export default function Header() {
 
           {/* Horizontal Category Taxonomy Links */}
           <nav className="flex-1 flex items-center gap-6 xl:gap-8 overflow-x-auto no-scrollbar py-1">
-            <Link
-              href="/category/smart-mobile"
-              className="flex items-center gap-1.5 whitespace-nowrap text-[13px] xl:text-[14px] font-[600] text-black hover:text-electronics-primary transition-colors"
-            >
-              <span>Smart Mobile</span>
-              <ChevronDown className="w-3.5 h-3.5 text-gray-400" />
-            </Link>
-            <Link
-              href="/category/ipad-tablets-and-laptops"
-              className="whitespace-nowrap text-[13px] xl:text-[14px] font-[600] text-black hover:text-electronics-primary transition-colors"
-            >
-              Ipad, Tablets & Laptops
-            </Link>
-            <Link
-              href="/category/accessories"
-              className="flex items-center gap-1.5 whitespace-nowrap text-[13px] xl:text-[14px] font-[600] text-black hover:text-electronics-primary transition-colors"
-            >
-              <span>Accessories</span>
-              <ChevronDown className="w-3.5 h-3.5 text-gray-400" />
-            </Link>
-            <Link
-              href="/category/smart-tv-and-audio"
-              className="flex items-center gap-1.5 whitespace-nowrap text-[13px] xl:text-[14px] font-[600] text-black hover:text-electronics-primary transition-colors"
-            >
-              <span>Smart Tv & Audio</span>
-              <ChevronDown className="w-3.5 h-3.5 text-gray-400" />
-            </Link>
-            <Link
-              href="/category/smart-wearables"
-              className="flex items-center gap-1.5 whitespace-nowrap text-[13px] xl:text-[14px] font-[600] text-black hover:text-electronics-primary transition-colors"
-            >
-              <span>Smart Wearables</span>
-              <ChevronDown className="w-3.5 h-3.5 text-gray-400" />
-            </Link>
+            {NAVIGATION_CATEGORIES.map((cat) => (
+              <Link
+                key={cat.id}
+                href={`/category/${cat.slug}`}
+                className="flex items-center gap-1.5 whitespace-nowrap text-[13px] xl:text-[14px] font-[600] text-black hover:text-electronics-primary transition-colors"
+              >
+                <span>{cat.title}</span>
+                {cat.subcategories && cat.subcategories.length > 0 && (
+                  <ChevronDown className="w-3.5 h-3.5 text-gray-400" />
+                )}
+              </Link>
+            ))}
           </nav>
 
           {/* Special Offer Animated Badge */}
